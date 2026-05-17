@@ -1,0 +1,26 @@
+# Credentials — never commit these
+privateKey.txt
+*.pem
+*.key
+
+# Results (large data files)
+results/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Python environment
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
